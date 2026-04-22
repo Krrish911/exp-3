@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Toolkit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Interactive Web Toolkit</h1>
+
+<!-- 1. Character Counter -->
+
+<section>
+    <h2>Live Character Counter</h2>
+    <textarea id="text" maxlength="100" placeholder="Type here..."></textarea>
+    <p>Characters: <span id="count">0</span>/100</p>
+</section>
+
+<!-- 2. Product Filter -->
+
+<section>
+    <h2>Product Filter</h2>
+    <select id="filter">
+        <option value="all">All</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+    </select>
+
+```
+<ul id="products">
+    <li data-price="200">Shoes - ₹200</li>
+    <li data-price="100">Shirt - ₹100</li>
+    <li data-price="300">Watch - ₹300</li>
+</ul>
+```
+
+</section>
+
+<!-- 3. SVG Drawing Tool -->
+
+<section>
+    <h2>SVG Drawing Tool</h2>
+    <svg id="canvas" width="300" height="300"></svg>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

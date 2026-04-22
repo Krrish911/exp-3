@@ -1,0 +1,22 @@
+body {
+font-family: Arial;
+padding: 20px;
+background: #f4f4f4;
+}
+
+section {
+margin-bottom: 20px;
+padding: 15px;
+background: white;
+border-radius: 10px;
+}
+
+textarea {
+width: 100%;
+height: 80px;
+}
+
+svg {
+border: 2px solid black;
+background: #fff;
+}
